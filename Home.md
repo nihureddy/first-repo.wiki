@@ -1,1 +1,1 @@
-[locale keyword] <http://www.oracle.com/us/technologies/java/locale-140624.html>
+[locale keyword] (http://www.oracle.com/us/technologies/java/locale-140624.html)
